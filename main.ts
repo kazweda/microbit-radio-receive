@@ -10,6 +10,3 @@ radio.onReceivedNumber(function (receivedNumber) {
 radio.setGroup(10)
 basic.showIcon(IconNames.Happy)
 basic.pause(1000)
-basic.forever(function () {
-	
-})
